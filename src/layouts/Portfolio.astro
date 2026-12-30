@@ -1,0 +1,59 @@
+---
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+import { chapters, type Chapter } from '../chapters';
+
+interface Props {
+  chapter: Chapter;
+}
+const { chapter } = Astro.props;
+const home = chapter.name === 'Prelude';
+const next = chapters[(chapters.indexOf(chapter) + 1) % chapters.length];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{chapter.name} — Quang Anh Bui | AnhEcdotes</title>
+    <link rel="icon" href="/assets/images/favicon.png" />
+    <meta property="og:title" content={(home ? 'AnhEcdotes' : chapter.name) + ' by Quang Anh Bui'} />
+    <meta property="og:description" content={chapter.subject + ' by Quang Anh Bui.'} />
+    <meta property="og:image" content={home ? chapter.thumbnail : chapter.cover} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap"
+    />
+  </head>
+  <body class={home ? undefined : 'chapter'}>
+    <header id="header">
+      <img class="cover" src={chapter.cover} alt="" fetchpriority="high" />
+      <Navigation active={chapter} />
+      <div class="intro">
+        {!home && (
+          <span class="label">
+            {chapter.number} &nbsp; / &nbsp; {chapter.subject}
+          </span>
+        )}
+        <h1>{home ? 'Quang Anh Bui' : chapter.name}</h1>
+        <p>{chapter.subtitle}</p>
+      </div>
+      <a class="scroll label" href="#about">
+        Scroll ↓
+      </a>
+    </header>
+    <main>
+      <slot />
+      {!home && (
+        <a class="next" href={next.href}>
+          <span class="label">{next.name === 'Prelude' ? 'Back to the beginning' : 'Next chapter'}</span>
+          <span class="chapter-title">{next.name} ↗</span>
+        </a>
+      )}
+    </main>
+    <Footer />
+  </body>
+</html>

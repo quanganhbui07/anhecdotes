@@ -1,0 +1,14 @@
+---
+import { chapters } from '../chapters';
+---
+
+<nav class="chapters" aria-label="Explore chapters">
+  {chapters.slice(1).map((item) => (
+    <a href={item.href}>
+      <img src={item.thumbnail} alt="" loading="lazy" />
+      <span class="label">{item.number}</span>
+      <span class="chapter-title">{item.name}</span>
+      <span class="label">{item.subject}</span>
+    </a>
+  ))}
+</nav>

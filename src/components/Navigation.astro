@@ -1,0 +1,39 @@
+---
+import { chapters, type Chapter } from '../chapters';
+
+interface Props {
+  active: Chapter;
+}
+const { active } = Astro.props;
+---
+
+<nav class="navbar label" aria-label="Main">
+  <a class="brand" href={active.name === 'Prelude' ? '#header' : chapters[0].href}>
+    AnhEcdotes
+  </a>
+  <button
+    type="button"
+    class="res-toggle"
+    aria-controls="nav-links"
+    aria-expanded="false"
+    aria-label="Menu"
+  >
+    <span></span>
+    <span></span>
+  </button>
+  <ul id="nav-links" class="nav-links">
+    {chapters.map((item) => (
+      <li>
+        <a
+          href={item === active ? '#header' : item.href}
+          aria-current={item === active ? 'page' : undefined}
+        >
+          {item.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+<script>
+  import '../scripts/navigation';
+</script>

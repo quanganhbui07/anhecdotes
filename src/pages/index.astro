@@ -1,0 +1,49 @@
+---
+import '../styles/base.css';
+import Portfolio from '../layouts/Portfolio.astro';
+import { chapters } from '../chapters';
+import ChapterLinks from '../components/ChapterLinks.astro';
+---
+
+<Portfolio chapter={chapters[0]}>
+  <section id="about" aria-labelledby="prologue">
+    <img
+      src="/assets/images/prelude/portrait.jpg"
+      alt="Quang Anh Bui holding a camera at a wooden table"
+      loading="lazy"
+    />
+    <div class="bio">
+      <span class="label">00</span>
+      <h2 id="prologue">Prologue</h2>
+      <p>
+        I’m Quang Anh, a photographer and software engineer from Hanoi. I built this site to share the
+        stories I photograph, the things I make, and the communities I work with.
+      </p>
+      <a href="#preview">Watch introduction ↘</a>
+    </div>
+  </section>
+  <figure id="quote">
+    <blockquote>
+      “Science is the pursuit of knowledge, and art is the pursuit of beauty. Both contribute to the
+      pursuit of truth.”
+    </blockquote>
+    <figcaption class="label">Anonymous</figcaption>
+  </figure>
+  <div id="preview">
+    <video
+      controls
+      playsinline
+      preload="none"
+      poster="/assets/images/gallery/film-poster.jpg"
+      aria-label="Introduction by Quang Anh Bui"
+    >
+      <source src="/assets/videos/introduction.mp4" type="video/mp4" />
+      <a href="/assets/videos/introduction.mp4">Watch introduction</a>
+    </video>
+    <button type="button" hidden aria-label="Play introduction"></button>
+  </div>
+  <ChapterLinks />
+  <script>
+    import '../scripts/prelude';
+  </script>
+</Portfolio>
