@@ -52,13 +52,39 @@
 .series, .other { text-align: center; }
 .series h2 { margin-bottom: .1em; }
 .series .phonetic { margin: 0 auto 3rem; font: italic 500 1.5rem var(--serif); }
-.triptych { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Size each spread to the screen while preserving every photograph's aspect ratio. */
+.series .prints, .collection {
+    margin-inline: auto;
+    gap: min(1.5vw, 2svh);
+}
+.series .prints { max-width: 132svh; }
+.series .bookends { max-width: 108svh; }
+.series .triptych {
+    max-width: 111svh;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.series img, .collection img {
+    height: auto;
+    max-height: min(76svh, calc(100svh - 96px));
+    object-fit: contain;
+}
 .bookends img:is(:first-child,:last-child) { grid-column: 1 / -1; }
 details { max-width: 62ch; margin: 1.5rem auto 0; text-align: left; }
 summary { cursor: pointer; text-align: center; padding: .75rem; }
 summary:hover { text-decoration: underline; text-underline-offset: 4px; }
-.other .prints { columns: 3; display: block; column-gap: 1.5vw; }
-.other img { margin-bottom: 1.5vw; break-inside: avoid; }
+/* One tall print alongside two pairs, balanced by their original proportions. */
+.collection {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .848fr) minmax(0, .722fr);
+    max-width: 132svh;
+    align-items: stretch;
+}
+.collection > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: min(1.5vw, 2svh);
+}
+.collection > img { align-self: center; }
 #quote + .story { padding-top: 0; }
 
 .next {
@@ -77,7 +103,6 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
         gap: 1rem;
     }
     .demos { row-gap: 2.5rem; }
-    .other .prints { columns: 1; }
-    .other img { margin-bottom: 1rem; }
+    .collection > div { gap: 1rem; }
     .story h2, .bio h2 { font-size: clamp(2.5rem, 10vw, 3.6rem); }
 }
