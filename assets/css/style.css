@@ -16,6 +16,9 @@
 .story p { max-width: 62ch; color: #474643; font-size: clamp(1rem, 1.16vw, 1.25rem); }
 .prints { align-items: center; }
 .prints img, .demos img { display: block; width: 100%; }
+.workstation img { aspect-ratio: 3 / 2; object-fit: cover; }
+.workstation img:nth-child(2) { object-position: center top; }
+.demos img { aspect-ratio: 16 / 9; max-height: 85svh; object-fit: cover; }
 .story video, .demos video { background: #090909; }
 .reel {
     margin-top: var(--space);
