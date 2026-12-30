@@ -1,6 +1,6 @@
 # AnhEcdotes
 
-Bùi Quang Anh’s portfolio brings together photography, engineering projects, and community work. The site uses HTML, CSS, and vanilla JavaScript.
+Quang Anh Bui’s portfolio brings together photography, engineering projects, and community work. The site uses HTML, CSS, and vanilla JavaScript.
 
 | Chapter | Page | Content |
 | --- | --- | --- |
