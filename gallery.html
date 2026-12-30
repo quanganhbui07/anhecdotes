@@ -9,7 +9,6 @@
   <link rel="icon" href="R (1).png">
 
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="lightbox.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
@@ -23,17 +22,15 @@
     </div>
     <div class="container">
       <div class="navbar">
-        <ul class="nav-links">
+        <button type="button" class="res-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-links" class="nav-links">
           <li><a href="index.html">PRELUDE</a></li>
           <li><a href="engineering.html">KINETIC</a></li>
           <li><a href="#">ELYSIAN</a></li>
           <li><a href="volunteer.html">SENTIENT</a></li>
         </ul>
-        <div class="res-toggle">
-          <div></div>
-          <div></div>
-          <div></div>
-        </div>
       </div>
     </div>
   </header>
@@ -54,11 +51,8 @@
               I began photography at 14 when my dad gifted me my first digital camera, the FUJIFILM X-T2. What started as capturing moments with friends and family quickly evolved into a deep passion for storytelling through images. Over two years, I explored various genres, from street and macro photography to my current focus on conceptual photography.
 <br><br>
 My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspired by the themes of Greek gods and deadly sins, portraying the depth of human emotions. Photography has become my silent symphony, where each image reveals the raw and often hidden layers of emotion, reflecting my inner world.
-              <br><br>
-              <h3>This is the story of Bùi Quang Anh...</h2>
-            </div>
-              
             </p>
+            <h3>This is the story of Bùi Quang Anh...</h3>
           </div>
         </div>
       </div>
@@ -138,11 +132,9 @@ My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspi
           </p>
         </div>
         <div class="post-gallery2">
-          <div class="image-container2">
-            <img src="rage/4.JPG" alt="Image 1" class="post-img">
-            <img src="rage/5.JPG" alt="Image 2" class="post-img">
-            <img src="rage/6.JPG" alt="Image 2" class="post-img">
-          </div>
+          <img src="rage/4.JPG" alt="Image 1" class="post-img">
+          <img src="rage/5.JPG" alt="Image 2" class="post-img">
+          <img src="rage/6.JPG" alt="Image 2" class="post-img">
         </div>
       </div>
     </div>
@@ -154,7 +146,7 @@ My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspi
     <div class="gallery">
       <div class="post">
         <div class="post-header">
-          <h3>ECSTACY AND LIBERATION</h3>
+          <h3>ECSTASY AND LIBERATION</h3>
           <h3>/ˈekstəsē/ and /ˌlibəˈrāSH(ə)n/</h3>
           <p class="post-caption">This <i>Dionysus: Ecstasy and Liberation</i> album is deeply personal to me because instead of
             being behind the camera, I was in front of it, modelling the first time ever in my life. It was truly a
@@ -214,20 +206,14 @@ My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspi
           </p>
         </div>
         <div class="post-gallery2">
-          <div class="image-container2">
-            <img src="grief/22.JPG" alt="Image 1" class="post-img">
-            <img src="grief/23.JPG" alt="Image 2" class="post-img">
-            <img src="grief/24.JPG" alt="Image 2" class="post-img">
-          </div>
+          <img src="grief/22.JPG" alt="Image 1" class="post-img">
+          <img src="grief/23.JPG" alt="Image 2" class="post-img">
+          <img src="grief/24.JPG" alt="Image 2" class="post-img">
         </div>
       </div>
     </div>
     
-    <a href="volunteer.html">
-      <button class="button">
-          NEXT
-      </button>
-    </a>
+    <a class="button" href="volunteer.html">NEXT</a>
     <br>
   </section>
   <br>
@@ -264,12 +250,12 @@ My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspi
     <div class="footer-container">
       <ul class="social-icons">
         <li>
-          <a href="https://www.facebook.com/bui.quanganh.33821/" class="flex">
+          <a href="https://www.facebook.com/bui.quanganh.33821/" aria-label="Facebook" class="flex">
             <i class="fa fa-facebook"></i>
           </a>
         </li>
         <li>
-          <a href="https://www.instagram.com/bobily.visuals/" class="flex">
+          <a href="https://www.instagram.com/bobily.visuals/" aria-label="Instagram" class="flex">
             <i class="fa fa-instagram"></i>
           </a>
         </li>
@@ -289,3 +275,4 @@ My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspi
   </footer>
   <!-- end of footer-->
 </body>
+</html>

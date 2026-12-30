@@ -8,7 +8,6 @@
     <link rel="icon" href="R (1).png">
     
     <link rel="stylesheet" href = "style.css">
-    <link rel="stylesheet" href = "lightbox.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
@@ -22,17 +21,15 @@
         </div>
         <div class="container">
             <div class="navbar">
-                <ul class="nav-links">
+                <button type="button" class="res-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul id="nav-links" class="nav-links">
                     <li><a href="index.html">PRELUDE</a></li>
                     <li><a href="engineering.html">KINETIC</a></li>
                     <li><a href="gallery.html">ELYSIAN</a></li>
                     <li><a href="#">SENTIENT</a></li>
                 </ul>
-                <div class="res-toggle">
-                    <div></div>
-                    <div></div>
-                    <div></div>
-                </div>
             </div>
         </div>
     </header>
@@ -119,12 +116,12 @@ I also really like children. That is why when I see underprivileged children in 
         <div class="footer-container">
           <ul class="social-icons">
             <li>
-              <a href="https://www.facebook.com/bui.quanganh.33821/" class="flex">
+              <a href="https://www.facebook.com/bui.quanganh.33821/" aria-label="Facebook" class="flex">
                 <i class="fa fa-facebook"></i>
               </a>
             </li>
             <li>
-              <a href="https://www.instagram.com/bobily.visuals/" class="flex">
+              <a href="https://www.instagram.com/bobily.visuals/" aria-label="Instagram" class="flex">
                 <i class="fa fa-instagram"></i>
               </a>
             </li>
