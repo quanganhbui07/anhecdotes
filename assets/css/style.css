@@ -50,7 +50,17 @@
 #image-gallery div { position: relative; }
 #image-gallery p { font: italic 500 1.5rem var(--serif); }
 .series, .other { text-align: center; }
-.series h2 { margin-bottom: .1em; }
+.series + .story { margin-top: 0; }
+.series + .story::before {
+    content: "";
+    display: block;
+    max-width: 132svh;
+    height: 1px;
+    margin: calc(var(--space) * .6) auto;
+    background: rgb(26 26 26 / 25%);
+}
+.series > .label { display: block; margin-bottom: 1rem; }
+.series h2 { margin: 0 0 .15em; }
 .series .phonetic { margin: 0 auto 3rem; font: italic 500 1.5rem var(--serif); }
 /* Size each spread to the screen while preserving every photograph's aspect ratio. */
 .series .prints, .collection {
