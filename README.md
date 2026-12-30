@@ -21,7 +21,7 @@ Open [localhost:8000](http://localhost:8000). No build step or package install i
 
 ## Edit the site
 
-- [Styles](assets/css/) — `prelude.css` styles the homepage. `style.css` styles the other three chapters.
+- [Styles](assets/css/) — `prelude.css` provides the shared design and homepage layout. `style.css` adds layouts for the three chapters.
 - [Scripts](assets/js/) — `script.js` handles navigation across all pages. `prelude.js` controls the introduction player.
 - [Photos](assets/images/) — Add photos to the relevant chapter folder. The [gallery](assets/images/gallery/) groups photos by series.
 - [Videos](assets/videos/) — `introduction.mp4` plays on Prelude. Kinetic uses the numbered clips.
