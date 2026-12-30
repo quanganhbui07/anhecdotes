@@ -9,7 +9,6 @@
   <link rel="icon" href="R (1).png">
 
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="lightbox.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
@@ -23,17 +22,15 @@
     </div>
     <div class="container">
       <div class="navbar">
-        <ul class="nav-links">
+        <button type="button" class="res-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-links" class="nav-links">
           <li><a href="index.html">PRELUDE</a></li>
           <li><a href="#">KINETIC</a></li>
           <li><a href="gallery.html">ELYSIAN</a></li>
           <li><a href="volunteer.html">SENTIENT</a></li>
         </ul>
-        <div class="res-toggle">
-          <div></div>
-          <div></div>
-          <div></div>
-        </div>
       </div>
     </div>
   </header>
@@ -107,7 +104,7 @@
         <h2>AUTOMATED SORTING SYSTEM</h2>
       </div>
       <div class="final-vid-and-text">
-        <video id="final" width="800" height="auto" controls>
+        <video id="final" width="800" controls playsinline preload="metadata">
           <source src="vid2.mp4" type="video/mp4" style="display: block;">
           Your browser does not support the video tag.
         </video>
@@ -144,7 +141,7 @@
       color: white">VIDEOS</u>
       <div class="video-container">
         <div class="video-and-des">
-          <video width="580" height="400" controls style="display: block; margin: 0 auto;">
+          <video width="580" height="400" controls playsinline preload="metadata" style="display: block; margin: 0 auto;">
             <source src="vid3.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -156,7 +153,7 @@
         </div>
 
         <div class="video-and-des">
-          <video width="580" height="400" controls style="display: block; margin: 0 auto;">
+          <video width="580" height="400" controls playsinline preload="metadata" style="display: block; margin: 0 auto;">
             <source src="vid1.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -171,7 +168,7 @@
 
       <div class="video-container">
         <div class="video-and-des">
-          <video width="580" height="400" controls style="display: block; margin: 0 auto;">
+          <video width="580" height="400" controls playsinline preload="metadata" style="display: block; margin: 0 auto;">
             <source src="vid7.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -183,7 +180,7 @@
         </div>
 
         <div class="video-and-des">
-          <video width="580" height="400" controls style="display: block; margin: 0 auto;">
+          <video width="580" height="400" controls playsinline preload="metadata" style="display: block; margin: 0 auto;">
             <source src="vid5.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -198,7 +195,7 @@
 
       <div class="video-container">
         <div class="video-and-des">
-          <video width="580" height="400" controls style="display: block; margin: 0 auto;">
+          <video width="580" height="400" controls playsinline preload="metadata" style="display: block; margin: 0 auto;">
             <source src="vid6.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -208,19 +205,14 @@
           </div>
         </div>
 
-        <div class="video-and-des" style="margin-top: 10px;">
-          <div class="video-and-des">
-            <img style="width: 100%; height: auto; max-width: 580px;" src="engineering/11.JPG" alt="Photo 1">
-            <div class="description" style="margin-top: 28px;">
-              The result was a beautifully crafted heart, formed with precise straight lines and graceful arcs
-            </div>
+        <div class="video-and-des">
+          <img style="width: 100%; height: auto; max-width: 580px;" src="engineering/11.JPG" alt="Photo 1">
+          <div class="description" style="margin-top: 28px;">
+            The result was a beautifully crafted heart, formed with precise straight lines and graceful arcs
           </div>
-          <a href="gallery.html">
-            <button class="button">
-              NEXT
-            </button>
-          </a>
         </div>
+      </div>
+      <a class="button" href="gallery.html">NEXT</a>
 
     </section>
 
@@ -231,12 +223,12 @@
     <div class="footer-container">
       <ul class="social-icons">
         <li>
-          <a href="https://www.facebook.com/bui.quanganh.33821/" class="flex">
+          <a href="https://www.facebook.com/bui.quanganh.33821/" aria-label="Facebook" class="flex">
             <i class="fa fa-facebook"></i>
           </a>
         </li>
         <li>
-          <a href="https://www.instagram.com/bobily.visuals/" class="flex">
+          <a href="https://www.instagram.com/bobily.visuals/" aria-label="Instagram" class="flex">
             <i class="fa fa-instagram"></i>
           </a>
         </li>
@@ -256,3 +248,4 @@
   </footer>
   <!-- end of main content-->
 </body>
+</html>

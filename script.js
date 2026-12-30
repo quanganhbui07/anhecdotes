@@ -1,18 +1,31 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const burger = document.querySelector('.res-toggle');
-    const navLinks = document.querySelector('.nav-links');
+document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.querySelector('.res-toggle');
+    const links = document.querySelector('.nav-links');
     const navbar = document.querySelector('.navbar');
 
-    burger.addEventListener('click', () => {
-        navLinks.classList.toggle('nav-active');
-    });
+    function setMenu(open) {
+        links.classList.toggle('nav-active', open);
+        toggle.setAttribute('aria-expanded', String(open));
+    }
 
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
+    toggle.addEventListener('click', () => setMenu(!links.classList.contains('nav-active')));
+    links.addEventListener('click', event => {
+        if (event.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('click', event => {
+        if (!navbar.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && links.classList.contains('nav-active')) {
+            setMenu(false);
+            toggle.focus();
         }
     });
-});
+    window.matchMedia('(max-width: 768px)').addEventListener('change', () => setMenu(false));
 
+    function updateNavbar() {
+        navbar.classList.toggle('scrolled', window.scrollY > 50);
+    }
+    window.addEventListener('scroll', updateNavbar, { passive: true });
+    updateNavbar();
+});
