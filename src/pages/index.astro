@@ -19,7 +19,7 @@ import ChapterLinks from '../components/ChapterLinks.astro';
         I’m Quang Anh, a photographer and software engineer from Hanoi. I built this site to share the
         stories I photograph, the things I make, and the communities I work with.
       </p>
-      <a href="#preview">Watch introduction ↘</a>
+      <a href="#preview">Watch introduction · 0:41 ↘</a>
     </div>
   </section>
   <figure id="quote">
@@ -34,15 +34,21 @@ import ChapterLinks from '../components/ChapterLinks.astro';
       controls
       playsinline
       preload="none"
-      poster="/assets/images/gallery/film-poster.jpg"
+      poster="/assets/images/prelude/film.webp"
       aria-label="Introduction by Quang Anh Bui"
     >
       <source src="/assets/videos/introduction.mp4" type="video/mp4" />
+      <track src="/intro.vtt" kind="captions" srclang="en" label="English"/>
       <a href="/assets/videos/introduction.mp4">Watch introduction</a>
     </video>
     <button type="button" hidden aria-label="Play introduction"></button>
   </div>
   <ChapterLinks />
+  <section class="contact" id="contact">
+    <span class="label">Photography &amp; collaborations</span>
+    <h2>Have a story in mind?</h2>
+    <a href="mailto:qbui@colgate.edu">Get in touch ↗</a>
+  </section>
   <script>
     import '../scripts/prelude';
   </script>

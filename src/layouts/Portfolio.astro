@@ -7,6 +7,13 @@ interface Props {
   chapter: Chapter;
 }
 const { chapter } = Astro.props;
+const descriptions = [
+  "Quang Anh Bui, photographer and software engineer from Hanoi. Explore portraits, robotics and community stories.",
+  "Inside my YuMi sorting robot, Penguin Jetstream, this website and the early development of IRIS.",
+  "Selected work from Inner Reflections, a photographic study of love, rage, liberation and grief.",
+  "Photographs from a Deaf awareness project, rural classrooms and community work in Vietnam."
+];
+const description = descriptions[chapters.indexOf(chapter)];
 const home = chapter.name === 'Prelude';
 const next = chapters[(chapters.indexOf(chapter) + 1) % chapters.length];
 ---
@@ -18,15 +25,13 @@ const next = chapters[(chapters.indexOf(chapter) + 1) % chapters.length];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{chapter.name} — Quang Anh Bui | AnhEcdotes</title>
     <link rel="icon" href="/assets/images/favicon.png" />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website"/>
+    <meta name="twitter:card" content="summary_large_image"/>
     <meta property="og:title" content={(home ? 'AnhEcdotes' : chapter.name) + ' by Quang Anh Bui'} />
-    <meta property="og:description" content={chapter.subject + ' by Quang Anh Bui.'} />
-    <meta property="og:image" content={home ? chapter.thumbnail : chapter.cover} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap"
-    />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(home ? '/assets/images/prelude/portrait.jpg' : chapter.cover, import.meta.env.SITE || ('https://' + (import.meta.env.VERCEL_PROJECT_PRODUCTION_URL || import.meta.env.VERCEL_URL || Astro.url.host))).href} />
+    <link rel="preload" href="/fonts/CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin="anonymous"/>
   </head>
   <body class={home ? undefined : 'chapter'}>
     <header id="header">
@@ -40,6 +45,7 @@ const next = chapters[(chapters.indexOf(chapter) + 1) % chapters.length];
         )}
         <h1>{home ? 'Quang Anh Bui' : chapter.name}</h1>
         <p>{chapter.subtitle}</p>
+        {home && <a class="direct label" href="/gallery.html#collections">View photography ↗</a>}
       </div>
       <a class="scroll label" href="#about">
         Scroll ↓
