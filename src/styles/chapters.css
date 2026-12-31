@@ -503,22 +503,9 @@ html:has(#viewer[open]) {
   aspect-ratio: 3 / 2;
   object-fit: cover;
 }
-.contact-strip {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(6px, 1vw, 18px);
-  margin-inline: var(--edge);
+#iris {
+  padding-bottom: 0;
 }
-.contact-strip img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-}
-#iris, .contact-strip + .next {
-  padding-bottom: 3rem;
-}
-.contact-strip + .next {
+#iris + .next {
   padding-top: 3rem;
 }
