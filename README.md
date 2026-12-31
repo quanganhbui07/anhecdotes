@@ -38,3 +38,9 @@ The check runs `@astrojs/check` with strict TypeScript settings. The build write
 ## Deploy
 
 [vercel.json](vercel.json) specifies `npm run build` and the `dist` output folder. [astro.config.mjs](astro.config.mjs) keeps the existing HTML filenames. Check the four pages, mobile menu, gallery controls and videos before merging.
+
+## Photography and game previews
+
+The Astro build generates responsive WebP prints in dist/prints and moves the index of older MP4 files to the front for streaming. Originals in public/assets are untouched. Run `node scripts/check.mjs` after building to check links and media. Preview the production build for responsive images.
+
+Project entries live in src/projects.ts. Kinetic includes a Java 21 build of Penguin Jetstream and a silent gameplay capture with simulated controls. To refresh it, run `sh package.sh` in the game repo and copy the resulting JAR into public/. The local Inter and Cormorant Garamond subsets have licenses in public/fonts.

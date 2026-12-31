@@ -8,7 +8,7 @@ import { chapters } from '../chapters';
       <img src={item.thumbnail} alt="" loading="lazy" />
       <span class="label">{item.number}</span>
       <span class="chapter-title">{item.name}</span>
-      <span class="label">{item.subject}</span>
+      <span class="label">{item.subject} ↗</span><span class="tease">{["","From a line of code to a moving arm.","Four emotions, one collection.","Inside the classroom and beyond."][chapters.indexOf(item)]}</span>
     </a>
   ))}
 </nav>

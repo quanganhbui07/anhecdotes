@@ -1,4 +1,5 @@
 ---
+import Index from "../components/Index.astro";
 import Portfolio from '../layouts/Portfolio.astro';
 import { chapters } from '../chapters';
 import '../styles/chapters.css';
@@ -24,7 +25,7 @@ import PhotoViewer from '../components/PhotoViewer.astro';
         photography to my current focus on conceptual photography.
       </p>
       <p>
-        My photo library, <i>INNER REFLECTIONS</i>, is a collection of nine albums inspired by the themes
+        Here are four selections from <i>Inner Reflections</i>, a collection of nine albums inspired by the themes
         of Greek gods and deadly sins, portraying the depth of human emotions. Photography has become my
         silent symphony, where each image reveals the raw and often hidden layers of emotion, reflecting
         my inner world.
@@ -38,221 +39,138 @@ import PhotoViewer from '../components/PhotoViewer.astro';
       <h2>Inner Reflections</h2>
     </div>
   </section>
-  <section class="story series">
+  <div id="collections"><Index label="Collection index" items={[{href:"#love",title:"Love"},{href:"#rage",title:"Rage"},{href:"#liberation",title:"Ecstasy and Liberation"},{href:"#grief",title:"Grief"},{href:"#other",title:"Other works"}]}/></div>
+  <section class="story series" id="love">
     <span class="label">Series 01</span>
     <h2>Love</h2>
-    <p class="phonetic">/ləv/</p>
+    <p class="phonetic">/lʌv/</p>
     <div class="prints bookends">
       <img
         loading="lazy"
         width="6000"
         height="3376"
         src="/assets/images/gallery/love/10.JPG"
-        alt="Love, 1"
+        alt="A rose tucked behind the ear, seen from the back"
       />
       <img
         loading="lazy"
         width="3332"
         height="4442"
         src="/assets/images/gallery/love/11.JPG"
-        alt="Love, 2"
+        alt="A gold hoop and chain against the curve of a neck"
       />
       <img
         loading="lazy"
         width="3376"
         height="4501"
         src="/assets/images/gallery/love/12.JPG"
-        alt="Love, 3"
+        alt="A bare shoulder and a red rose against dark hair"
       />
       <img
         loading="lazy"
         width="5325"
         height="2996"
         src="/assets/images/gallery/love/2.JPG"
-        alt="Love, 4"
+        alt="Fingers holding a rose against a pale background"
       />
     </div>
-    <details>
-      <summary>Artist’s notes</summary>
-      <p>
-        Love is a breath-taking thing. It keeps me awake at night, my thoughts filled with her even in my
-        dreams. I long for her touch, her voice, and the warmth of her affection. Love to me is a emotion
-        beyond describing—powerful and full of wonder. That’s why I poured my heart into capturing my
-        love for her in my album, <i>Aphrodite: Love</i>. Through every image, I strive to express what
-        words can’t—the depth, the beauty, and the mystery of what love means to me.
-      </p>
-      <p>
-        The model in the pictures had her face out of the frame as to symbolize that love is deeply
-        personal. It’s my way of saying that love is experienced uniquely by everyone. Whether it's the
-        love between opposite genders, the bond of friendship, brotherhood, or the warmth of
-        motherhood—love takes countless forms, each meaningful in its own way.
-      </p>
-      <p>
-        The rose, which appears in nearly every picture, symbolizes love in its purest form. Yet, love is
-        not solely beautiful; it can also be painful, much like the rose’s thorns. While most of my
-        memories of her are filled with beauty and joy, some evoke a bittersweet ache that lingers in my
-        heart.
-      </p>
-    </details>
+    <details><summary>Artist’s notes</summary><p>I kept her face outside the frame. I wanted the curve of a neck, a gold chain or the way she held a flower to carry the intimacy of the portrait. The rose kept returning in <i>Aphrodite</i>. Its thorns felt as much a part of love as its petals.</p></details>
   </section>
-  <section class="story series">
+  <section class="story series" id="rage">
     <span class="label">Series 02</span>
     <h2>Rage</h2>
-    <p class="phonetic">/rāj/</p>
+    <p class="phonetic">/ɹeɪdʒ/</p>
     <div class="prints triptych">
       <img
         loading="lazy"
         width="3000"
         height="6000"
         src="/assets/images/gallery/rage/4.JPG"
-        alt="Rage, 1"
+        alt="A face half hidden in deep red shadow"
       />
       <img
         loading="lazy"
         width="3000"
         height="6000"
         src="/assets/images/gallery/rage/5.JPG"
-        alt="Rage, 2"
+        alt="Red light tracing a bent head and shoulder"
       />
       <img
         loading="lazy"
         width="3000"
         height="6000"
         src="/assets/images/gallery/rage/6.JPG"
-        alt="Rage, 3"
+        alt="Hands pressed against a face in red light"
       />
     </div>
-    <details>
-      <summary>Artist’s notes</summary>
-      <p>
-        I unleash my anger as a form of rage. Rage blinds my vision, and puts me in a state of chaotic
-        madness, skewing my judgement. This fury stems from the pressures of school, the weight of exam
-        results, peer expectations, and countless other stresses that build up within me. Whenever I feel
-        inadequate, rage erupts as screams and expressions of hatred. My album, <i>Ares: Rage</i>{' '}
-        captures these moments, serving as a canvas where I can confront my turmoil.
-      </p>
-      <p>
-        All three pictures were taken in red lighting with low exposure, with bright highlights on the
-        model’s skin, capturing the raw essense of rage and anger. The color red not only represents
-        anger, but also danger, implying that unleashing the rage within can ultimately harm oneself, as
-        illustrated by the blood on the model’s hand, a poignant reminder of the pain that comes from
-        internal conflict.
-      </p>
-      <p>
-        The second picture was inspired by “The fallen angel” by Alexander Cabanel. The concept of “The
-        fallen angel” often symbolizes a being that has succumbed to darker emotions, in this case, rage.
-        “The fallen angel” reflects the impact of rage on one’s identity, suggesting that giving in to
-        rage could alter them, pulling them into darkness and distorting who they once were.
-      </p>
-    </details>
+    <details><summary>Artist’s notes</summary><p>In <i>Ares</i>, I wanted to photograph what happens just before anger spills over. I underexposed the portraits and let red light catch the skin. The second frame draws on the expression in Alexandre Cabanel’s <i>The Fallen Angel</i>.</p></details>
   </section>
-  <section class="story series">
+  <section class="story series" id="liberation">
     <span class="label">Series 03</span>
     <h2>Ecstasy and Liberation</h2>
-    <p class="phonetic">/ˈekstəsē/ and /ˌlibəˈrāSH(ə)n/</p>
+    <p class="phonetic">/ˈɛkstəsi/ and /ˌlɪbəˈɹeɪʃən/</p>
     <div class="prints">
       <img
         loading="lazy"
         width="4160"
         height="4160"
         src="/assets/images/gallery/ecstasy-and-liberation/13.JPG"
-        alt="Ecstasy and Liberation, 1"
+        alt="A hand resting against parted lips in the grass"
       />
       <img
         loading="lazy"
         width="750"
         height="750"
         src="/assets/images/gallery/ecstasy-and-liberation/16.JPG"
-        alt="Ecstasy and Liberation, 2"
+        alt="A portrait framed by candles and dark leaves"
       />
       <img
         loading="lazy"
         width="4160"
         height="4160"
         src="/assets/images/gallery/ecstasy-and-liberation/14.JPG"
-        alt="Ecstasy and Liberation, 3"
+        alt="A bottle tilted above an upturned face"
       />
       <img
         loading="lazy"
         width="2643"
         height="2643"
         src="/assets/images/gallery/ecstasy-and-liberation/15.JPG"
-        alt="Ecstasy and Liberation, 4"
+        alt="A reclined self-portrait with a hand across the cheek"
       />
     </div>
-    <details>
-      <summary>Artist’s notes</summary>
-      <p>
-        This <i>Dionysus: Ecstasy and Liberation</i> album is deeply personal to me because instead of
-        being behind the camera, I was in front of it, modelling the first time ever in my life. It was
-        truly a perspective changing experience as a conceptual photographer.
-      </p>
-      <p>
-        Through this experience, I learned how to pose and express emotions, discovering just how
-        challenging it can be to follow a photographer's choreography and instructions. This created a
-        profound understanding and appreciation for my previous models that I worked with in the past,
-        enhancing myself to guide them more effectively in the future. I am looking forward to modelling
-        in future albums, aiming to gain more experience in photography.
-      </p>
-      <p>
-        Dionysus symbolizes emotional liberation, the release of repressed feelings, and embodies the
-        chaotic and frenzied side of human nature. By stepping out of my comfort zone and immersing
-        myself in a state of total ecstasy creative flow, I have allowed myself to portray the greek god
-        as authentic and deeply meaningful as possible. Thus, the tittle of the album: Ecstasy and
-        Liberation.
-      </p>
-    </details>
+    <details><summary>Artist’s notes</summary><p>For <i>Dionysus</i>, I stepped in front of the camera for the first time. Trying to follow directions while expressing something as unrestrained as ecstasy changed how I give directions to the people I photograph.</p></details>
   </section>
-  <section class="story series">
+  <section class="story series" id="grief">
     <span class="label">Series 04</span>
     <h2>Grief</h2>
-    <p class="phonetic">/ɡrēf/</p>
+    <p class="phonetic">/ɡɹiːf/</p>
     <div class="prints triptych">
       <img
         loading="lazy"
         width="3000"
         height="6000"
         src="/assets/images/gallery/grief/22.JPG"
-        alt="Grief, 1"
+        alt="Blue light falls on a shrouded figure"
       />
       <img
         loading="lazy"
         width="3000"
         height="6000"
         src="/assets/images/gallery/grief/23.JPG"
-        alt="Grief, 2"
+        alt="A figure clutching a skull beneath a veil"
       />
       <img
         loading="lazy"
         width="2739"
         height="5479"
         src="/assets/images/gallery/grief/24.JPG"
-        alt="Grief, 3"
+        alt="Two figures separated by shadow"
       />
     </div>
-    <details>
-      <summary>Artist’s notes</summary>
-      <p>
-        This year, I lost a family member on a cold winter day. His passing was sudden, leaving behind
-        only memories and sobbing family members. Grief is present in many people, especially at the
-        death of their loved ones. <i>Hades: Grief and Sorrow</i> encapsulates the altitude of my sadness
-        at his depature.
-      </p>
-      <p>
-        Hades, often associated with the god of the Underwold, is an immortal figure untouched by human
-        emotion. Yet, in my album, Hades becomes the vessel for expressing profound grief. Though seldom
-        thought of this way, as the god who rules the dead, Hades is tied to human grief. He embodies the
-        permanence and inevitability of death, making the symbol of ultimate mourning.
-      </p>
-      <p>
-        In addition, In Greek Mythology, Hades is fated to be separated with his beloved wife,
-        Persephone. The skulls in the photos could be seen as symbols of Persephone—depicting sorrow and
-        grief, even in death himself, conveying an ironic, nearly laughable story. Perhaps it is just a
-        way for me to cope, finding solace through laughing in the face of death.
-      </p>
-    </details>
+    <details><summary>Artist’s notes</summary><p>I lost a family member suddenly on a cold winter day. In <i>Hades</i>, I imagined even the ruler of the dead having to grieve. I thought of his separation from Persephone as I photographed the skulls. There was a strange comfort in finding a little humor in that reversal.</p></details>
   </section>
-  <section class="story other">
+  <section class="story other" id="other">
     <h2>Other works</h2>
     <div class="prints collection">
       <img
@@ -296,5 +214,6 @@ import PhotoViewer from '../components/PhotoViewer.astro';
       </div>
     </div>
   </section>
+  <nav class="crosslinks" aria-label="More photography"><a href="/volunteer.html#awareness">Events &amp; documentary work ↗</a><a href="#collections">Collection index ↑</a></nav>
   <PhotoViewer />
 </Portfolio>

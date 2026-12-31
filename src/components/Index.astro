@@ -1,0 +1,7 @@
+---
+interface Props {items:{href:string,title:string}[], label:string}
+const {items,label}=Astro.props;
+---
+<nav class="index" aria-label={label}>
+ {items.map(({href,title},i)=><a href={href}><small class="label">0{i+1}</small>{title}</a>)}
+</nav>
