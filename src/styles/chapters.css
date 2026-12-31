@@ -134,7 +134,8 @@
 }
 .series .phonetic {
   margin: 0 auto 3rem;
-  font: italic 500 1.5rem var(--serif);
+  font: 400 1.25rem/1.5 "Times New Roman", serif;
+  letter-spacing: .035em;
 }
 /* Size each spread to the screen while preserving every photograph's aspect ratio. */
 .series .prints,
@@ -337,18 +338,6 @@ summary:hover {
 .case video {
   aspect-ratio: 3/2;
 }
-.documentary figcaption {
-  font: italic 1.25rem/1.3 var(--serif);
-  margin-top: 0.85rem;
-}
-.documentary .prints {
-  grid-template-columns: 3fr 2fr;
-  align-items: start;
-}
-.documentary .story:nth-child(even) .prints {
-  grid-template-columns: 2fr 3fr;
-}
-.documentary .prints img,
 .chapter #about img {
   height: auto;
 }
@@ -479,4 +468,35 @@ html:has(#viewer[open]) {
   .index a {
     padding-block: 0.4rem;
   }
+}
+
+.documentary .prints {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.documentary .prints figure {
+  margin: 0;
+  aspect-ratio: 3 / 2;
+}
+.documentary .prints img {
+  height: 100%;
+  object-fit: cover;
+}
+.contact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 18px);
+  margin-inline: var(--edge);
+}
+.contact-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+#iris, .contact-strip + .next {
+  padding-bottom: 3rem;
+}
+.contact-strip + .next {
+  padding-top: 3rem;
 }
