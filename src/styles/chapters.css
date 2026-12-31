@@ -470,15 +470,37 @@ html:has(#viewer[open]) {
   }
 }
 
-.documentary .prints {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-.documentary .prints figure {
+/* Sentient */
+.documentary .story {
   margin: 0;
-  aspect-ratio: 3 / 2;
+  padding-block: clamp(3rem, 6vw, 6rem);
+  text-align: center;
+  border-top: 1px solid #201b161c;
+}
+#awareness { background: #f6ede7; }
+#teaching { background: #edf1ef; }
+#art { background: #fff7e8; }
+#giving { background: #eeebf1; }
+
+.documentary .text-pair {
+  display: block;
+  margin-bottom: clamp(1.75rem, 3vw, 3rem);
+}
+.documentary h2 {
+  max-width: none;
+  margin: .65rem auto 1rem;
+  font-size: clamp(2.4rem, 5vw, 5rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.documentary p {
+  margin-inline: auto;
+  text-wrap: pretty;
 }
 .documentary .prints img {
-  height: 100%;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
 }
 .contact-strip {
